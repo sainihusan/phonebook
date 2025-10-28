@@ -1,0 +1,80 @@
+/* ====== General Reset ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #1e293b;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* ====== App Container ====== */
+div {
+  max-width: 500px;
+  width: 100%;
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* ====== Headings ====== */
+h2 {
+  margin-bottom: 20px;
+  color: #0f172a;
+  text-align: center;
+}
+
+/* ====== Filter Input ====== */
+input {
+  padding: 8px 12px;
+  margin: 5px 0 15px 0;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  width: 100%;
+  font-size: 16px;
+}
+
+/* ====== Button ====== */
+button {
+  padding: 8px 16px;
+  background-color: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+
+/* ====== List ====== */
+ul {
+  list-style: none;
+}
+
+li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* ====== Form Fields ====== */
+form div {
+  margin-bottom: 10px;
+}
+
+/* ====== Debug Display ====== */
+div.debug {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #64748b;
+}
